@@ -1,0 +1,6 @@
+GoogleService-Info.plist*
+._*
+*.app
+*.ipa
+*.dsym
+.vscode/

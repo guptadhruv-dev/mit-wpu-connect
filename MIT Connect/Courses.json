@@ -1,0 +1,173 @@
+[
+    {
+        "id" : "AJN129",
+        "name": "Engineering & Technology",
+        "schools": [
+            "School of Mechanical Engineering",
+            "School of Computer Engineering & Technology",
+            "School of Electronics & Communication Engineering",
+            "School of Civil Engineering",
+            "School of Electrical Engineering",
+            "School of Chemical Engineering",
+            "School of Petroleum Engineering"
+        ],
+        "links": [
+            "https://mechanical-engineering.mitwpu.edu.in/",
+            "https://computer-engineering.mitwpu.edu.in/",
+            "https://electronics-communication-engineering.mitwpu.edu.in/",
+            "https://civil-engineering.mitwpu.edu.in/",
+            "https://electrical-engineering.mitwpu.edu.in/",
+            "https://chemical-engineering.mitwpu.edu.in/",
+            "https://petroleum-engineering.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJN1AAA29",
+        "name": "Science",
+        "schools": [
+            "School of Computer Science",
+            "School of Mathematics & Statistics",
+            "School of Physics",
+            "School of Chemistry",
+            "School of Biology"
+        ],
+        "links": [
+            "https://computer-science.mitwpu.edu.in/",
+            "https://mathematics-statistics.mitwpu.edu.in/",
+            "https://physics.mitwpu.edu.in/",
+            "https://chemistry.mitwpu.edu.in/",
+            "https://biology.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AAXJN129",
+        "name": "Integrated B.Tech after 10th",
+        "schools": [
+            "School of Polytechnic & Skill Development"
+        ],
+        "links": [
+            "https://polytechnic-skill.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJN1X219",
+        "name": "Governance",
+        "schools": [
+            "School of Government"
+        ],
+        "links": [
+            "https://government.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJN12221A9",
+        "name": "Consciousness",
+        "schools": [
+            "School of Consciousness"
+        ],
+        "links": [
+            "https://consciousness.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "A222N129",
+        "name": "Fine Arts, Media and Communication",
+        "schools": [
+            "School of Fine Arts",
+            "School of Media and Communication",
+            "School of Photography"
+        ],
+        "links": [
+            "https://fine-arts.mitwpu.edu.in/",
+            "https://media-journalism.mitwpu.edu.in/",
+            "https://photography.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJN1291112M",
+        "name": "Public Policy",
+        "schools": [
+            "School of Public Policy"
+        ],
+        "links": [
+            "https://public-policy.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJN1290929220",
+        "name": "Commerce",
+        "schools": [
+            "School of Commerce"
+        ],
+        "links": [
+            "https://commerce.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "AJALZMZN129",
+        "name": "Sustainability Studies",
+        "schools": [
+            "School of Sustainable Development",
+            "School of Public Health",
+            "School of Ecology and Environmental Management"
+        ],
+        "links": [
+            "https://sustainable-development.mitwpu.edu.in/",
+            "https://public-health.mitwpu.edu.in/",
+            "https://ecology-environmental.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "ZAJN129",
+        "name": "Peace Studies",
+        "schools": [
+            "Faculty of Peace Studies"
+        ],
+        "links": [
+            "https://peace-studies.mitwpu.edu.in/"
+        ]
+    },
+    {
+        "id" : "DAJN129",
+        "name": "Design",
+        "schools": ["School of Design"],
+        "links": ["https://design.mitwpu.edu.in/"]
+    },
+    {
+        "id" : "aajhah12",
+        "name": "Faculty of Hospitality Management",
+        "schools": ["School of Hospitality Management"],
+        "links": ["https://hospitality.mitwpu.edu.in/"]
+    },
+    {
+        "id" : "LAJN129",
+        "name": "Law",
+        "schools": ["School of Law"],
+        "links": ["https://law.mitwpu.edu.in/"]
+    },
+    {
+        "id" : "LAAAJN129",
+        "name": "Liberal Arts",
+        "schools": ["School of Liberal Arts"],
+        "links": ["https://liberal-arts.mitwpu.edu.in/"]
+    },
+    {
+        "id" : "EDUAJN129",
+        "name": "Education",
+        "schools": ["School of Education"],
+        "links": ["https://education.mitwpu.edu.in/"]
+    },
+    {
+        "id" : "PHAAJN129",
+        "name": "Pharmacy",
+        "schools": ["School of Pharmacy"],
+        "links": ["https://mitwpu.edu.in/programmes/school-of-health-science-technologies/department-of-pharmaceutical-sciences"]
+    },
+    {
+        "id" : "MANAAJN129",
+        "name": "Management",
+        "schools": ["School of Management PG", "School of Management UG"],
+        "links": ["https://management.mitwpu.edu.in/", "https://ug-management.mitwpu.edu.in/"]
+    }
+]
+ 
